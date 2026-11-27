@@ -1,0 +1,41 @@
+:root {
+    --background:#FBEFE4;
+    --surface: #FBF8F4; /*fundo de card\painel*/
+    --surface-raised:#FBEFE4; /*camada a cima*/
+    --on-surface:#381c05;  /*texto principal*/
+    --on-surface-muted: #7a4318;/*texto secundario*/
+    --outline:#b48f73; /*bordas e divisores sutis*/
+/*----CORES DE MARCA ("primitivas")*/
+--primary: #AA7441;/*ação principal*/
+--primary-second: #ebd9c6;
+--primary-pressed:#885a2e; /*para houver*/
+--on-primary:#362211;
+--secondary: #A3724C; /*ações sociais*/
+--on-secondary:#502f16; 
+--accent:#A97441;  /*Destaque*/
+--on-accent:#f38e00;
+--success:#6F7454;
+--on-success:#323a01;
+--warning:#E5C18F;
+--on-warning:#f59a1b;
+--danger:#e06c4f;
+--on-danger:#531d0f;
+
+
+/*tokens semânticos */
+--text-heading: var(--on-surface);
+--text-body: var(--on-surface);
+--text-muted: var(--on-surface);
+--text-inverse: var(--on-surface);
+--text-link:var(--primary-pressed);
+--text-link-hover:var(var(--primary));
+--surface-page:var(--background);
+--surface-card:var(var(--surface));
+--surface-sunken:var(--background);
+--border-subtle:var(--outline);
+--border-default: var(--outline);
+--accent-primary: var(var(--primary));
+--accent-primary-hover:var(--primary-pressed);
+--accent-secondary:var(--accent-primary);
+--focus-ring:var(--);
+}
