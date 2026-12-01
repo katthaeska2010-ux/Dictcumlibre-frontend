@@ -1,19 +1,15 @@
-import { Navigate, Outlet } from 'react-router-dom'
 
+import { Navigate, Outlet } from 'react-router-dom'
 import { useAuth } from '../../context/AuthContext'
 
 function RequireAuth() {
-const { autenticado, carregando } = useAuth()
+  const { usuario } = useAuth()
 
-if (carregando) {
-return null
-}
+  if (!usuario) {
+    return <Navigate to="/login" replace />
+  }
 
-if (!autenticado) {
-return <Navigate to="/login" replace />
-}
-
-return <Outlet />
+  return <Outlet />
 }
 
 export { RequireAuth }

@@ -1,3 +1,5 @@
+
+
 import { useState } from "react"
 import { useForm } from 'react-hook-form'
 import { zodResolver} from '@hookform/resolvers/zod'
@@ -81,13 +83,13 @@ function RegisterForm() {
                     error={errors.senha?.message}
                 />
 
-                <Input
-                    label="Confirmar senha"
+               <Input
+                    label="ConfirmarSenha"
                     id="confirmarSenha"
                     type="password"
                     placeholder="********"
                     autoComplete="new-password"
-                    {...register('confirmar senha')}
+                    {...register('confirmarSenha')}
                     error={errors.confirmarSenha?.message}
                 />
 
