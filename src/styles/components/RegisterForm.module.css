@@ -106,3 +106,9 @@ font-size: var(--text-xs);
 border-top: 1px solid var(--outline);
 padding-top: var(--space-4);
 }
+
+.erroGeral {
+ color: var(--danger);
+ font-size: var(--text-sm);
+ margin: 0;
+}
