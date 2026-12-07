@@ -37,5 +37,4 @@
 --accent-primary: var(--primary);
 --accent-primary-hover:var(--primary-pressed);
 --accent-secondary:var(--accent-primary);
---focus-ring:var(--);
 }
