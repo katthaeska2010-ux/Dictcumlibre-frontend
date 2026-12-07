@@ -30,11 +30,11 @@
 --text-link:var(--primary-pressed);
 --text-link-hover:var(var(--primary));
 --surface-page:var(--background);
---surface-card:var(var(--surface));
+--surface-card:var(--surface);
 --surface-sunken:var(--background);
 --border-subtle:var(--outline);
 --border-default: var(--outline);
---accent-primary: var(var(--primary));
+--accent-primary: var(--primary);
 --accent-primary-hover:var(--primary-pressed);
 --accent-secondary:var(--accent-primary);
 --focus-ring:var(--);
