@@ -1,5 +1,5 @@
 import { forwardRef } from "react"
-import styles from '../styles/components/Input.module.css'
+import styles from '../styles/components/input.module.css'
 const Input = forwardRef(function Input({label, id, error, className = '', ...props}, ref ){
 return (
     <div className={styles.field}>
