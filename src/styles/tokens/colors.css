@@ -28,7 +28,7 @@
 --text-muted: var(--on-surface);
 --text-inverse: var(--on-surface);
 --text-link:var(--primary-pressed);
---text-link-hover:var(var(--primary));
+--text-link-hover:var(--primary);
 --surface-page:var(--background);
 --surface-card:var(--surface);
 --surface-sunken:var(--background);
