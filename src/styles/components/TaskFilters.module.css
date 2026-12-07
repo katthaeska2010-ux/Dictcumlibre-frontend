@@ -4,7 +4,7 @@
     gap: var(--space-4);
 }
  
-.buscarWrapper {position:relative};
+.buscarWrapper {position:relative;}
 .buscarIcon{
     position: absolute;
     left:16px;
